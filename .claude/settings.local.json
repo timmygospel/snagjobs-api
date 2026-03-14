@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd C:/github/snagjobs-api && npm install 2>&1)",
+      "Bash(cd C:/github/snagjobs-api && npm test 2>&1)",
+      "Bash(npm test:*)",
+      "Bash(cd C:/github/snagjobs-api && npx jest health.test.ts 2>&1 | tail -15)",
+      "Bash(cd C:/github/snagjobs-api && npx jest --testPathPattern=\"health\" --detectOpenHandles 2>&1 | tail -20)"
+    ]
+  }
+}
